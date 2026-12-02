@@ -1,0 +1,44 @@
+# Environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js and Expo
+node_modules/
+.expo/
+web-build/
+coverage/
+.next/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Generated native projects
+/frontend/android/
+/frontend/ios/
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
